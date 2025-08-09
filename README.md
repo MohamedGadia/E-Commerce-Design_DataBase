@@ -84,3 +84,7 @@ CREATE INDEX idx_orders_user_created ON commerce.orders(user_id, created_at);
 ## 📧 Contact
 For questions or suggestions, feel free to open an **issue** or submit a **pull request**.
 
+## Programmer
+**Mohamed Ahmed Gadia**  
+Email: [mohamedgadia00@gmail.com]  
+LinkedIn: [Mohamed Gadia](https://www.linkedin.com/in/mohamedgadia) 
